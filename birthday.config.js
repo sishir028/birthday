@@ -17,7 +17,7 @@ const birthday = {
     greeting: "My dearest {name},",
     paragraphs: [
     "   Happy birthday my love! 🎉❤️ I hope this day brings you as much joy as you have brought into my life 💖 and take away all the sorrows from your life. 🌸",
-    "   This is your third birthday since we got together, and I still can't believe how lucky I am to have you in my life. 🥹❤️ I cherish every moment we spend together and look forward to many more birthdays with you. 🎂💕",
+    "   This is your fourth birthday since we got together, and I still can't believe how lucky I am to have you in my life. 🥹❤️ I cherish every moment we spend together and look forward to many more birthdays with you. 🎂💕",
     "   I miss the time we were nearby and hangout every once in a while. 🫂 I wish we were in the same city. 🌍❤️ ",
     "   You are one of the most incredible and hardworking people I have ever met. 🌟💪 Sometimes when you feel that your hardwork is not being paid off, always remember time will come one day, and all the hard work you are putting in will eventually pay off. 🌱✨",
     "   Never mistaken yourself thinking that you are alone when you are facing difficulites, I am and will always be there by your side. 🤝❤️",
