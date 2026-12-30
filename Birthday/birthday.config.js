@@ -1,5 +1,6 @@
 // Edit this file, save it, then reload index.html. No rebuild is needed.
 // Use {name}, {from}, and {to} in the text below. Media paths are relative to index.html.
+const a=1;
 const birthday = {
   name: "Pukulu",
   title: "Happy Birthday",
