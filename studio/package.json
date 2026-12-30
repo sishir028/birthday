@@ -1,0 +1,15 @@
+{
+  "name": "birthday-local-studio",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "@ffmpeg-installer/win32-x64": "4.1.0",
+    "@napi-rs/canvas": "1.2.1",
+    "@fontsource/cormorant-garamond": "6.0.0",
+    "@fontsource/pinyon-script": "6.0.0",
+    "@fontsource/caveat": "6.0.0",
+    "@fontsource/nunito": "6.0.0",
+    "fontkit": "^2.0.4",
+    "playwright-core": "1.66.1"
+  }
+}
